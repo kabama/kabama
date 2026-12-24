@@ -126,7 +126,10 @@ concrets et de poursuivre ma montée en compétences.
 
 ## Contact
 
-Je suis disponible pour échanger autour d'une opportunité
-de stage, d'alternance ou de développement d'applications.
+Disponible pour échanger autour d'une opportunité de stage,
+d'alternance ou de développement d'applications.
 
-[Retrouvez mes projets sur GitHub](https://github.com/kabama?tab=repositories)
+- 📍 Grenoble, France
+- 💼 [LinkedIn](https://www.linkedin.com/in/mamady-arafan-kaba-ba247398)
+- 📧 [Me contacter par e-mail](mailto:kaba.mamady.arafan@gmail.com)
+- 💻 [Découvrir mes projets](https://github.com/kabama?tab=repositories)
